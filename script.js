@@ -107,6 +107,8 @@ function applyScientificOp() {
     
     if (!operation) return;
     
+// 新增科學計算函數
+function scientificCalc(operation) {
     try {
         let value = eval(currentInput);
         let result;

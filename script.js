@@ -100,6 +100,13 @@ function calculatePercentage() {
     }
 }
 
+// 新增科學計算函數（下拉選單版本）
+function applyScientificOp() {
+    let select = document.getElementById('scientificOp');
+    let operation = select.value;
+    
+    if (!operation) return;
+    
 // 新增科學計算函數
 function scientificCalc(operation) {
     try {
@@ -131,6 +138,9 @@ function scientificCalc(operation) {
         
         currentInput = result.toString();
         updateDisplay();
+        
+        // 重置選單
+        select.value = '';
     } catch (error) {
         currentInput = 'Error';
         updateDisplay();
